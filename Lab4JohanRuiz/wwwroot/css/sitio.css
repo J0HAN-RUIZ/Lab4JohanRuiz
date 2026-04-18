@@ -1,0 +1,177 @@
+﻿/* Colores principales */
+:root {
+    --azul-oscuro: #1a2a6c;
+    --azul-medio: #2d4a8a;
+    --azul-claro: #4a6fa5;
+    --morado-claro: #8b5cf6;
+    --morado-oscuro: #6d28d9;
+    --fondo-gradiente: linear-gradient(135deg, #1a2a6c 0%, #2d4a8a 50%, #8b5cf6 100%);
+}
+
+/* Fondo general */
+body {
+    background: linear-gradient(135deg, #e0e7ff 0%, #ddd6fe 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar personalizado */
+.navbar {
+    background: var(--fondo-gradiente) !important;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.navbar-brand, .nav-link {
+    color: white !important;
+    font-weight: bold;
+}
+
+    .navbar-brand:hover, .nav-link:hover {
+        color: #ddd6fe !important;
+        transform: scale(1.05);
+        transition: 0.3s;
+    }
+
+/* Títulos */
+h1 {
+    color: var(--azul-oscuro);
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+    border-left: 5px solid var(--morado-claro);
+    padding-left: 15px;
+    margin-bottom: 25px;
+}
+
+/* Tabla */
+.table {
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+    .table thead {
+        background: var(--fondo-gradiente);
+        color: white;
+    }
+
+        .table thead th {
+            font-weight: bold;
+            border: none;
+        }
+
+    .table tbody tr:hover {
+        background-color: #e0e7ff;
+        transition: 0.3s;
+    }
+
+/* Botones */
+.btn-primary {
+    background: linear-gradient(135deg, var(--azul-medio), var(--azul-oscuro));
+    border: none;
+    transition: 0.3s;
+}
+
+    .btn-primary:hover {
+        background: linear-gradient(135deg, var(--azul-oscuro), var(--morado-claro));
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+.btn-danger {
+    background: linear-gradient(135deg, #dc2626, #991b1b);
+    border: none;
+}
+
+.btn-secondary {
+    background: linear-gradient(135deg, #6b7280, #4b5563);
+    border: none;
+}
+
+/* Formularios */
+.form-group label {
+    color: var(--azul-oscuro);
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.form-control, select {
+    border-radius: 8px;
+    border: 1px solid #c7d2fe;
+    transition: 0.3s;
+}
+
+    .form-control:focus, select:focus {
+        border-color: var(--morado-claro);
+        box-shadow: 0 0 5px rgba(139, 92, 246, 0.5);
+    }
+
+/* Tarjetas y contenedores */
+.card, .row > div {
+    background-color: rgba(255,255,255,0.9);
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Alertas */
+.alert-danger {
+    background: linear-gradient(135deg, #fee2e2, #fecaca);
+    border: none;
+    color: #991b1b;
+    font-weight: bold;
+}
+
+/* Enlaces */
+a {
+    color: var(--azul-medio);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+    a:hover {
+        color: var(--morado-claro);
+        text-decoration: underline;
+    }
+/* Centrar todo el contenido */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Centrar la tabla */
+.table-container {
+    display: flex;
+    justify-content: center;
+}
+
+.table {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Centrar formularios */
+.row {
+    display: flex;
+    justify-content: center;
+}
+
+    .row .col-md-4 {
+        width: 100%;
+        max-width: 500px;
+    }
+
+/* Centrar títulos */
+h1 {
+    text-align: center;
+}
+
+/* Centrar botones en formularios */
+.form-group {
+    text-align: center;
+}
+
+/* Centrar el texto de "No hay productos" */
+.text-center {
+    text-align: center !important;
+}
